@@ -13,4 +13,28 @@
     <string name="item_liste">Liste</string>
     <string name="item_maj">Maj</string>
     <string name="item_quitter">Quitter</string>
+
+    <!-- Boutons communs -->
+    <string name="bouton_ajouter">Ajouter</string>
+    <string name="bouton_supprimer">Supprimer</string>
+    <string name="bouton_quitter">Quitter</string>
+    <string name="message_vide">message</string>
+
+    <!-- Écran Ajout d'un échantillon -->
+    <string name="titre_ajout">Ajout d\'un échantillon</string>
+    <string name="ajout_titre">Saisie d\'un échantillon :</string>
+    <string name="ajout_code">Saisir ici un code</string>
+    <string name="ajout_libelle">Saisir ici un libellé</string>
+    <string name="ajout_stock">Saisir ici un stock</string>
+
+    <!-- Écran Liste des échantillons -->
+    <string name="titre_liste">Liste des échantillons</string>
+    <string name="liste_titre">Liste des échantillons :</string>
+    <string name="liste_vide">Aucun échantillon pour l\'instant.</string>
+
+    <!-- Écran Mise à jour du stock -->
+    <string name="titre_maj">Mise à jour du stock</string>
+    <string name="maj_titre">MAJ d\'un échantillon :</string>
+    <string name="maj_code">Saisir ici un code</string>
+    <string name="maj_qte">Saisir ici une quantité</string>
 </resources>

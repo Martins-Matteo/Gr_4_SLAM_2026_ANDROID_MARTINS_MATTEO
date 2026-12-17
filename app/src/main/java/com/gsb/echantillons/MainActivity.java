@@ -1,10 +1,10 @@
 package com.gsb.echantillons;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.widget.Button;
-import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
@@ -45,11 +45,10 @@ public class MainActivity extends AppCompatActivity {
         Button buttonListe = findViewById(R.id.menuButtonListeEchantillons);
         Button buttonMaj = findViewById(R.id.menuButtonMajEchantillons);
 
-        // Ce qui se passe quand on clique sur chaque bouton.
-        // Pour l'instant : un message. À l'étape suivante, chaque bouton ouvrira son écran.
-        buttonAjout.setOnClickListener(v -> afficherMessage("ouverture fenêtre Ajout !"));
-        buttonListe.setOnClickListener(v -> afficherMessage("ouverture fenêtre Liste !"));
-        buttonMaj.setOnClickListener(v -> afficherMessage("ouverture fenêtre Maj !"));
+        // Ce qui se passe quand on clique sur chaque bouton : on ouvre l'écran correspondant
+        buttonAjout.setOnClickListener(v -> ouvrirEcran(AjoutEchantillon.class));
+        buttonListe.setOnClickListener(v -> ouvrirEcran(ListeEchantillons.class));
+        buttonMaj.setOnClickListener(v -> ouvrirEcran(MajEchantillon.class));
     }
 
     /**
@@ -73,22 +72,25 @@ public class MainActivity extends AppCompatActivity {
             finish(); // ferme l'écran, donc l'application
             return true;
         } else if (itemId == R.id.ajout) {
-            afficherMessage("ouverture fenêtre Ajout !");
+            ouvrirEcran(AjoutEchantillon.class);
             return true;
         } else if (itemId == R.id.liste) {
-            afficherMessage("ouverture fenêtre Liste !");
+            ouvrirEcran(ListeEchantillons.class);
             return true;
         } else if (itemId == R.id.maj) {
-            afficherMessage("ouverture fenêtre Maj !");
+            ouvrirEcran(MajEchantillon.class);
             return true;
         }
         return super.onOptionsItemSelected(item);
     }
 
     /**
-     * Affiche un petit message temporaire en bas de l'écran (un « Toast »).
+     * Ouvre un autre écran (une « sous-activité »).
+     * Un Intent est une demande faite à Android : « ouvre l'écran de cette classe ».
+     * L'écran principal reste en dessous : quand le sous-écran se ferme (finish()), on revient ici.
      */
-    private void afficherMessage(String message) {
-        Toast.makeText(getApplicationContext(), message, Toast.LENGTH_SHORT).show();
+    private void ouvrirEcran(Class<?> ecran) {
+        Intent intent = new Intent(this, ecran);
+        startActivity(intent);
     }
 }

@@ -21,6 +21,20 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Les trois sous-écrans : chaque écran (activité) doit être déclaré ici, sinon il ne peut pas s'ouvrir.
+             exported="false" : seuls les écrans de cette application peuvent les ouvrir. -->
+        <activity
+            android:name=".AjoutEchantillon"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ListeEchantillons"
+            android:exported="false" />
+        <activity
+            android:name=".MajEchantillon"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
