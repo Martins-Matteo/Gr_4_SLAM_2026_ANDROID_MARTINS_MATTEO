@@ -1,3 +1,16 @@
 <resources>
-    <string name="app_name">GsbEchantillons</string>
+    <string name="app_name">GSB Échantillons</string>
+
+    <!-- Écran principal -->
+    <string name="menu_titre">Application de gestion des échantillons de compléments alimentaires</string>
+    <string name="menu_ajout">Ajouter un nouvel échantillon</string>
+    <string name="menu_liste">Liste des échantillons</string>
+    <string name="menu_maj">Maj d\'un échantillon</string>
+
+    <!-- Menu (bouton ⋮ de la barre du haut) -->
+    <string name="item_echantillons">Échantillons</string>
+    <string name="item_ajout">Ajout</string>
+    <string name="item_liste">Liste</string>
+    <string name="item_maj">Maj</string>
+    <string name="item_quitter">Quitter</string>
 </resources>

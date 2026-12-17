@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu de l'écran principal : il s'ouvre avec le bouton ⋮ en haut à droite.
+     « Échantillons » contient un sous-menu avec les trois écrans. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/echantillons"
+        android:title="@string/item_echantillons">
+        <menu android:id="@+id/sousMenu">
+            <item
+                android:id="@+id/ajout"
+                android:title="@string/item_ajout" />
+            <item
+                android:id="@+id/liste"
+                android:title="@string/item_liste" />
+            <item
+                android:id="@+id/maj"
+                android:title="@string/item_maj" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/quitter"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        android:title="@string/item_quitter" />
+
+</menu>
